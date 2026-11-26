@@ -60,3 +60,38 @@ PYTHON_BIN="$PWD/.venv/bin/python" bash reproduction/run_acceptance.sh \
 耗时包含模型搜索和最终评价。匿名条件的两次模型生成分析程序出现类型错误、内存不足，错误已返回给 Agent 并保留；后续搜索仍成功生成候选和最终结果。当前结果只说明流程能够完成，五轮下三项均未恢复等价公式。
 
 逐分钟记录严格使用该时刻已经产生的候选。前期没有候选的时间点保留为空，不能用结束公式补充。SYM/MIN 的逐分钟裁决、EFF 完整评分和跨 seed STAB 明确登记为 unresolved；上游最终裁决的 Token 用量没有写入原生 benchmark 文件，该字段也保留为未知。
+
+## 本机五项并行与用量统计
+
+`pilot5-deepseek.json` 选择 BPG0、CRK0、MatSci0、PO0、II.6.15b_1_0，每项最多30轮，一次运行，五项并行。内部使用固定seed26091320，无多种子重复。调用 CPA DeepSeek v4.1 Flash/high，单次输出上限65536。源码兼容官方物理公式的 `Abs` 名称，最终裁决保存逐请求原始用量。模型版本与输出上限均在配置中记录。
+
+```bash
+PYTHON_BIN="$PWD/../.agent/work/SYMBOLIC-EVOLUTION-001/environment-cpython/bin/python" \
+  bash reproduction/run_main.sh --output-root .agent/work/SRH-DEEPSEEK-001/pilot5
+```
+
+相同源码、配置和数据可以继续读取同一结果目录，已完成项目按SHA256核验后跳过；失败项目保留原始记录，不自动重跑。原生进程出错时保留其按验证MSE选择的候选和执行错误，不能按测试分数选择其他公式。三项执行错误会停止剩余队列。
+
+```bash
+../.agent/work/SYMBOLIC-EVOLUTION-001/environment-cpython/bin/python \
+  reproduction/report_usage.py .agent/work/SRH-DEEPSEEK-001/pilot5 \
+  --output .agent/work/SRH-DEEPSEEK-001/usage-live.json
+```
+
+`report_usage.py` 根据原始API响应核验输入、输出、推理子集和缓存子集，读取GNU time保存的进程CPU时间、最大RSS与总耗时，并按官方价格折算费用。推理Token已经包含在输出Token内，缓存Token已经包含在输入Token内。该费用估计与CPA上游实际扣费分别记录；未知用量和代理内部重试不视为零。完成后可加入 `--require-finished` 生成正式统计。
+
+本次原始记录与控制状态位于 `.agent/work/SRH-DEEPSEEK-001/pilot5/`。机器为homelab，完整CPU描述、可用核心和物理内存写入批次 `manifest.json`；整项实验未额外设置CPU或内存配额，沙箱保持原生限制。逐分钟证据仍沿用前述明确的未完成评分清单。
+
+五项于2026-11-26并行完成，均执行30轮。正式统计为 [pilot5-results.json](pilot5-results.json)，原生运行源码为 `0468595`。五项启动时间相差0.004秒，实验执行总时间约16分钟。
+
+| 题目 | 总耗时（分钟） | 输入Token | 输出Token（含推理） | 官方价格折算（元） | 符号等价 |
+|---|---:|---:|---:|---:|---|
+| BPG0 | 12.54 | 1,115,259 | 96,931 | 0.480 | 否 |
+| CRK0 | 11.47 | 1,198,863 | 64,375 | 0.450 | 否 |
+| MatSci0 | 16.00 | 1,037,784 | 67,189 | 0.426 | 否 |
+| PO0 | 11.33 | 953,063 | 58,407 | 0.346 | 否 |
+| II.6.15b_1_0 | 7.14 | 794,792 | 32,223 | 0.206 | 是 |
+
+共150次搜索请求、5次最终裁决，5,418,886 Token，其中输入5,099,761、输出319,125；缓存输入4,559,232，推理输出230,680，两个子集分别已经计入输入和输出。全部响应的用量字段齐全，并与原生计数一致。按当时官方空闲时段价格和实际缓存命中折算合计1.9082元，CPA实际扣费未知。五项进程最大RSS分别约0.968、1.014、1.024、0.994、0.707 GiB，CPU时间合计998.81秒；这些值描述观察到的进程消耗。
+
+API错误与客户端重试均为0。Agent工具执行错误共15次，原始错误和后续候选均保留。59条时间记录重新计算了全部终态ID/OOD，与原生结果一致；七份数据文件SHA256保持不变。当前五项属于运行与消耗检查，不能据此复现论文全量分数；逐分钟六轴缺失项在各任务 `evidence/unresolved.json` 中明确记录。
