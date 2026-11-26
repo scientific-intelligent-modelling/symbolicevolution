@@ -72,7 +72,7 @@ print(eval("x1 + np.sin(x2)", {"__builtins__": {}}, {"x1": x1, "x2": x2, "np": n
         result = self.tool.execute(
             """expr = "__import__('os').environ.get('HOME')"\nprint(eval(expr))"""
         )
-        assert result["stdout"].strip() == "/tmp/home"
+        assert result["stdout"].strip() == "None"
 
     def test_indirect_eval_is_allowed(self):
         result = self.tool.execute('e = eval\nprint(e("1+1"))')
@@ -109,7 +109,7 @@ print(hasattr(value, "__len__"))
 
     def test_os_module_sees_only_sanitized_environment(self):
         result = self.tool.execute("import os\nprint(os.environ.get('HOME'))")
-        assert result["stdout"].strip() == "/tmp/home"
+        assert result["stdout"].strip() == "None"
 
     def test_subprocess_module_is_available_inside_the_namespace(self):
         result = self.tool.execute("import subprocess\nprint(subprocess.__name__)")

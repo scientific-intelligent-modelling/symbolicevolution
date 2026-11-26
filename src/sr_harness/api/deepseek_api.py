@@ -1,5 +1,6 @@
 # Copyright (c) 2024-present, Yumeow. Licensed under the MIT License.
 import httpx
+import json
 from openai import DefaultHttpxClient, OpenAI
 from typing import Any
 from .base_api import BaseAPI, ProgressCallback, ProviderSampleResult
@@ -62,8 +63,11 @@ class DeepSeekAPI(BaseAPI):
         callback: ProgressCallback | None = None,
     ) -> ProviderSampleResult:
         endpoint = self.get_env("DEEPSEEK_ENDPOINT", "https://api.deepseek.com")
+        request_timeout = float(self.get_env("DEEPSEEK_REQUEST_TIMEOUT_SECONDS", "300"))
+        if request_timeout <= 0:
+            raise ValueError("DEEPSEEK_REQUEST_TIMEOUT_SECONDS must be positive")
         client = OpenAI(
-            timeout=300.0,
+            timeout=request_timeout,
             max_retries=0,
             api_key=self.get_env("DEEPSEEK_API_KEY", required=True),
             base_url=endpoint,
@@ -85,6 +89,11 @@ class DeepSeekAPI(BaseAPI):
             **({"max_tokens": max_tokens} if max_tokens is not None else {}),
             "temperature": temperature,
         }
+        extra_body = json.loads(self.get_env("DEEPSEEK_EXTRA_BODY", "{}"))
+        if not isinstance(extra_body, dict) or set(extra_body) - {"thinking", "reasoning_effort"}:
+            raise ValueError("DEEPSEEK_EXTRA_BODY supports thinking and reasoning_effort only")
+        if extra_body:
+            payload["extra_body"] = extra_body
         if self.tool_box is None:
             pass
         elif not self.tool_box.native_tool_calls:

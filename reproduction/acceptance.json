@@ -1,0 +1,31 @@
+{
+  "task_id": "SYMBOLIC-EVOLUTION-001",
+  "upstream_revision": "67d57b5e6cbf67c14644797f3b788d0e75a9dd16",
+  "dataset_revision": "4f22d48100d94125d3af1e7bd40897fcc7f9597d",
+  "provider": "deepseek",
+  "model": "commandcode-cliproxyapi/deepseek/deepseek-v4.1-flash",
+  "endpoint": "https://api.bosspanel.top/v1",
+  "thinking": {"type": "enabled"},
+  "reasoning_effort": "high",
+  "max_tokens": 65536,
+  "request_timeout_seconds": 900,
+  "seed": 26091320,
+  "split_random_state": 42,
+  "validation_fraction": 0.2,
+  "R": 1,
+  "C": 1,
+  "L": 5,
+  "K": 1,
+  "tools": [
+    "statistics_analysis", "relationship_analysis", "read_skill", "evaluate_formula",
+    "submit_formula", "constant_fit", "call_pysr", "call_sindy", "code_executor"
+  ],
+  "cases": [
+    {"id": "synth", "dataset": "bio_pop_growth", "problem": "BPG0", "anonymize": false},
+    {"id": "transform", "dataset": "lsrtransform", "problem": "II.6.15b_1_0", "anonymize": false},
+    {"id": "transform_anon", "dataset": "lsrtransform", "problem": "II.6.15b_1_0", "anonymize": true}
+  ],
+  "formal_paper_reproduction": false,
+  "paper_refinement_steps": 30,
+  "scope": "使用每项最多五轮的真实接入验收，验证原生搜索和三种数据条件；模型与预算独立记录。"
+}

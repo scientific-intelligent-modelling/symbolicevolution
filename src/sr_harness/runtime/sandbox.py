@@ -239,7 +239,8 @@ class _SandboxProcessRunner:
     @staticmethod
     def _safe_environment(*, root: str, temporary: str) -> dict[str, str]:
         return {
-            "HOME": "/tmp/home",
+            "XDG_CACHE_HOME": f"{temporary}/cache",
+            "XDG_CONFIG_HOME": f"{temporary}/config",
             "LANG": "C.UTF-8",
             "LC_ALL": "C.UTF-8",
             "MPLBACKEND": "Agg",
