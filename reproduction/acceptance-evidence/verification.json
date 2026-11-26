@@ -1,0 +1,361 @@
+{
+  "runs": [
+    {
+      "case": "synth",
+      "returncode": 0,
+      "seconds": 111.55490228405688,
+      "started_at": 1795674993.013419,
+      "finished_at": 1795675104.5683236,
+      "problem": "BPG0",
+      "anonymize": false,
+      "expression": "param('a', value=1.0111326935515723) * P * (1 - P / param('K', value=100.05352265201799)) + param('c', value=1.338634481754225)",
+      "id_metrics": {
+        "mse": 0.0036533861523493655,
+        "nmse": 0.00010774582218582243,
+        "r2": 0.9998922541778141,
+        "acc01": 0.478,
+        "kdt": 0.9996312567418028,
+        "mape": 0.3618642408515419,
+        "num_valid_points": 500
+      },
+      "ood_metrics": {
+        "mse": 1.7298819825642458e-05,
+        "nmse": 0.0053544872022908245,
+        "r2": 0.9946455127977092,
+        "acc01": 0.618,
+        "kdt": 0.9999559108517208,
+        "mape": 0.22135489510036352,
+        "num_valid_points": 500
+      },
+      "symbolic_acc": false,
+      "symbolic_acc_detail": "y_pred is not close to y_true within tolerances; LLM judgement agrees: Predicted replaces the ground-truth P^(1/3) term with a constant and uses different fitted coefficients, so the mathematical structure is not equivalent.",
+      "result_path": ".agent/work/SYMBOLIC-EVOLUTION-001/runs-001/synth/results/bio_pop_growth_BPG0.jsonl",
+      "result_sha256": "68086fadb136488332e6d7efe78f45cf1cc10b3fe8d8ab97a1d380f3fa70ea96",
+      "source_revision": "9df1887a040c2400dc284c5851cfd36e4383ac56",
+      "search_responses": 5,
+      "search_token_usage": {
+        "prompt": 79025,
+        "answer": 12533
+      },
+      "judge_token_usage": null,
+      "judge_token_status": "upstream benchmark does not persist judge usage",
+      "minute_records": 2,
+      "native_candidate_selection_replayed": true,
+      "final_metrics_replayed": true,
+      "native_evidence": [
+        {
+          "path": ".agent/work/SYMBOLIC-EVOLUTION-001/runs-001/synth/args.json",
+          "sha256": "c1942144c2dab17a47b2dcfaea9775fb5f546c8570e33a2b51dde18567609789"
+        },
+        {
+          "path": ".agent/work/SYMBOLIC-EVOLUTION-001/runs-001/synth/execution.json",
+          "sha256": "65e111b55f413f6fba3ba5e933a1ad0947d1b8faa3f2a9f1c8f8f4a80ee4d17d"
+        },
+        {
+          "path": ".agent/work/SYMBOLIC-EVOLUTION-001/runs-001/synth/experiments/BPG0_20261126_143637/api_calls.jsonl",
+          "sha256": "eb902bdf72811a317051be4f22aa754d136bb36a35d13b6dc993dd6db329f650"
+        },
+        {
+          "path": ".agent/work/SYMBOLIC-EVOLUTION-001/runs-001/synth/experiments/BPG0_20261126_143637/nodes.jsonl",
+          "sha256": "daff9e6e9ace3cf87fdc41fafbc98b5548fc489c59ab6035850d8c6f3a2441ac"
+        },
+        {
+          "path": ".agent/work/SYMBOLIC-EVOLUTION-001/runs-001/synth/experiments/BPG0_20261126_143637/response.jsonl",
+          "sha256": "c9e6bfe8c884e84679a1b0a8a4a2c83302cfdf58b8047d628a7f51ef0bb13652"
+        },
+        {
+          "path": ".agent/work/SYMBOLIC-EVOLUTION-001/runs-001/synth/experiments/BPG0_20261126_143637/result.json",
+          "sha256": "8036504517a5e289e540ad517929b38887435e2fc362d56494ba1b8e72e8db25"
+        },
+        {
+          "path": ".agent/work/SYMBOLIC-EVOLUTION-001/runs-001/synth/experiments/BPG0_20261126_143637/result.jsonl",
+          "sha256": "9586abd7e9a364b8ea156c5eb0034fa48b5d14c2dbdc55883188e97deee246ec"
+        },
+        {
+          "path": ".agent/work/SYMBOLIC-EVOLUTION-001/runs-001/synth/experiments/BPG0_20261126_143637/run.json",
+          "sha256": "969ae3ba706636a389f39e9bac04f64c3dc3c00d89577de507a42275f067ce84"
+        },
+        {
+          "path": ".agent/work/SYMBOLIC-EVOLUTION-001/runs-001/synth/experiments/BPG0_20261126_143637/tool_calls.jsonl",
+          "sha256": "b2ad8a6aa770c58a45abb19b77a09d40782ca9358692ee9aaa0fd2df15acc79a"
+        },
+        {
+          "path": ".agent/work/SYMBOLIC-EVOLUTION-001/runs-001/synth/info.log",
+          "sha256": "62f16e65383d9e0f0ffdd0fa95017b22111dc94343dd48af96d30a99be3fa07b"
+        },
+        {
+          "path": ".agent/work/SYMBOLIC-EVOLUTION-001/runs-001/synth/native.log",
+          "sha256": "d09e8b2397b0fcbc2897311ee3fbc58bbc6a65ebe8660c6f97c074666c714686"
+        },
+        {
+          "path": ".agent/work/SYMBOLIC-EVOLUTION-001/runs-001/synth/results/bio_pop_growth_BPG0.jsonl",
+          "sha256": "68086fadb136488332e6d7efe78f45cf1cc10b3fe8d8ab97a1d380f3fa70ea96"
+        },
+        {
+          "path": ".agent/work/SYMBOLIC-EVOLUTION-001/runs-001/synth/summary/all.json",
+          "sha256": "6486eec79e23f1aff1b3d1760257e39aafbbc4282a36bf4598c28f218afb88b7"
+        },
+        {
+          "path": ".agent/work/SYMBOLIC-EVOLUTION-001/runs-001/synth/summary/bio_pop_growth.json",
+          "sha256": "6486eec79e23f1aff1b3d1760257e39aafbbc4282a36bf4598c28f218afb88b7"
+        },
+        {
+          "path": ".agent/work/SYMBOLIC-EVOLUTION-001/runs-001/synth/verification.json",
+          "sha256": "d9d914267651194f07922d61349728e1fc5e4bb20372080a906ab76588a78c2c"
+        }
+      ]
+    },
+    {
+      "case": "transform",
+      "returncode": 0,
+      "seconds": 66.63948642800096,
+      "started_at": 1795674993.014175,
+      "finished_at": 1795675059.653664,
+      "problem": "II.6.15b_1_0",
+      "anonymize": false,
+      "expression": "param('c', value=4.242673485536598) * Ef * epsilon * r ** 3 / cos(theta) * (1 + param('a', value=1.302768532919668) * (theta - 1.5708) ** 2)",
+      "id_metrics": {
+        "mse": 163.4274113055129,
+        "nmse": 0.00020878177254722485,
+        "r2": 0.9997912182274528,
+        "acc01": 0.39285,
+        "kdt": 0.9713204634514738,
+        "mape": 0.14997040793574706,
+        "num_valid_points": 20000
+      },
+      "ood_metrics": null,
+      "symbolic_acc": false,
+      "symbolic_acc_detail": "y_pred is not close to y_true within tolerances; LLM judgement agrees: Predicted replaces the exact factor 1/sin(theta) from 1/sin(2*theta) with a fitted quadratic factor (1 + a*(theta - pi/2)^2) times a different constant; this is a finite-range approximation, not an algebraic identity.",
+      "result_path": ".agent/work/SYMBOLIC-EVOLUTION-001/runs-001/transform/results/lsrtransform_II.6.15b_1_0.jsonl",
+      "result_sha256": "d6bde58f3c995c6ab9940fc1603a48a9e04a2dabb938bd1307943f9dd3a5b6e4",
+      "source_revision": "9df1887a040c2400dc284c5851cfd36e4383ac56",
+      "search_responses": 5,
+      "search_token_usage": {
+        "prompt": 75440,
+        "answer": 5601
+      },
+      "judge_token_usage": null,
+      "judge_token_status": "upstream benchmark does not persist judge usage",
+      "minute_records": 1,
+      "native_candidate_selection_replayed": true,
+      "final_metrics_replayed": true,
+      "native_evidence": [
+        {
+          "path": ".agent/work/SYMBOLIC-EVOLUTION-001/runs-001/transform/args.json",
+          "sha256": "ffef54e9457aa31a18999aaeebe758a59c42f90b7b51aa617288d198ea6f6495"
+        },
+        {
+          "path": ".agent/work/SYMBOLIC-EVOLUTION-001/runs-001/transform/execution.json",
+          "sha256": "30ea77830196242f162e224737b904660dd250d24de4e5b3cb15d4169841f25b"
+        },
+        {
+          "path": ".agent/work/SYMBOLIC-EVOLUTION-001/runs-001/transform/experiments/II.6.15b_1_0_20261126_143638/api_calls.jsonl",
+          "sha256": "4927c0a380acbb2fbb640cea4c9cb8a7794596c39ca5c1a641abb10b2c906a93"
+        },
+        {
+          "path": ".agent/work/SYMBOLIC-EVOLUTION-001/runs-001/transform/experiments/II.6.15b_1_0_20261126_143638/nodes.jsonl",
+          "sha256": "3236a63da0c0bee4997c79fd2e203bf84dad4330ad5a02b998c8f1dc3051a783"
+        },
+        {
+          "path": ".agent/work/SYMBOLIC-EVOLUTION-001/runs-001/transform/experiments/II.6.15b_1_0_20261126_143638/response.jsonl",
+          "sha256": "8f07193e21852b2cb1088ed555ce6683d229f0a6ed938456c369833e9b8adfde"
+        },
+        {
+          "path": ".agent/work/SYMBOLIC-EVOLUTION-001/runs-001/transform/experiments/II.6.15b_1_0_20261126_143638/result.json",
+          "sha256": "4c218499e2bba00b96aab26c27a53c795b8ec3aee3363564439eca29787b6fca"
+        },
+        {
+          "path": ".agent/work/SYMBOLIC-EVOLUTION-001/runs-001/transform/experiments/II.6.15b_1_0_20261126_143638/result.jsonl",
+          "sha256": "c6953b3191a640288fd73e115ec42ef6d837710ee66d7bae99e64419d47aecb4"
+        },
+        {
+          "path": ".agent/work/SYMBOLIC-EVOLUTION-001/runs-001/transform/experiments/II.6.15b_1_0_20261126_143638/run.json",
+          "sha256": "71ab2eace43a9d119fe65978429e5e65f299d6fca90408c8ec0329fce8bb13aa"
+        },
+        {
+          "path": ".agent/work/SYMBOLIC-EVOLUTION-001/runs-001/transform/experiments/II.6.15b_1_0_20261126_143638/tool_calls.jsonl",
+          "sha256": "fccbc062af3e54aeb857340b315071cc9d9046739ee8e02e9de8a480a887dc92"
+        },
+        {
+          "path": ".agent/work/SYMBOLIC-EVOLUTION-001/runs-001/transform/info.log",
+          "sha256": "6a6fa553ef4f18b29a22ae5d0a408649d1c0891a5a8927c1c6975d98db04d8e1"
+        },
+        {
+          "path": ".agent/work/SYMBOLIC-EVOLUTION-001/runs-001/transform/native.log",
+          "sha256": "42d44217b29bcbd1b2454466722d23e9031a83eb797fc7f3dcf5480674fd47c8"
+        },
+        {
+          "path": ".agent/work/SYMBOLIC-EVOLUTION-001/runs-001/transform/results/lsrtransform_II.6.15b_1_0.jsonl",
+          "sha256": "d6bde58f3c995c6ab9940fc1603a48a9e04a2dabb938bd1307943f9dd3a5b6e4"
+        },
+        {
+          "path": ".agent/work/SYMBOLIC-EVOLUTION-001/runs-001/transform/summary/all.json",
+          "sha256": "25bd2f644b370ae200db2f887023624e7aa93371c7520bd250cc1a1ce8b4f4b9"
+        },
+        {
+          "path": ".agent/work/SYMBOLIC-EVOLUTION-001/runs-001/transform/summary/lsrtransform.json",
+          "sha256": "25bd2f644b370ae200db2f887023624e7aa93371c7520bd250cc1a1ce8b4f4b9"
+        },
+        {
+          "path": ".agent/work/SYMBOLIC-EVOLUTION-001/runs-001/transform/verification.json",
+          "sha256": "45d04c6a495b003be6161acc403aca9a5ee08d1c3b58e6f576414b48713f3c3f"
+        }
+      ]
+    },
+    {
+      "case": "transform_anon",
+      "returncode": 0,
+      "seconds": 126.29366396798287,
+      "started_at": 1795674993.0144007,
+      "finished_at": 1795675119.3080664,
+      "problem": "II.6.15b_1_0",
+      "anonymize": true,
+      "expression": "x1 * x2 * x4 / cos(x3)",
+      "id_metrics": {
+        "mse": 702444.0990594907,
+        "nmse": 0.8973863254972312,
+        "r2": 0.10261367450276881,
+        "acc01": 0.0,
+        "kdt": 0.8228285584849956,
+        "mape": 0.9395217422678381,
+        "num_valid_points": 20000
+      },
+      "ood_metrics": null,
+      "symbolic_acc": false,
+      "symbolic_acc_detail": "y_pred is not close to y_true within tolerances; LLM judgement agrees: Predicted simplifies to x1*x2*x4/cos(x3), while ground truth contains x4^3 and sin(2*x3) with a constant factor; these are not algebraically equivalent over the domain.",
+      "result_path": ".agent/work/SYMBOLIC-EVOLUTION-001/runs-001/transform_anon/results/lsrtransform_II.6.15b_1_0.jsonl",
+      "result_sha256": "87fec7ebaa5f87716beda092841219b5d6c248460bb6625ae2ba248d67a47b25",
+      "source_revision": "9df1887a040c2400dc284c5851cfd36e4383ac56",
+      "search_responses": 5,
+      "search_token_usage": {
+        "prompt": 88651,
+        "answer": 12477
+      },
+      "judge_token_usage": null,
+      "judge_token_status": "upstream benchmark does not persist judge usage",
+      "minute_records": 2,
+      "native_candidate_selection_replayed": true,
+      "final_metrics_replayed": true,
+      "native_evidence": [
+        {
+          "path": ".agent/work/SYMBOLIC-EVOLUTION-001/runs-001/transform_anon/args.json",
+          "sha256": "3b7ea80dc95613ccc831dc9aa6af2499364b0611b6c9dfaa69ae447ddb5aef30"
+        },
+        {
+          "path": ".agent/work/SYMBOLIC-EVOLUTION-001/runs-001/transform_anon/execution.json",
+          "sha256": "5a84aad0e42126d8fc606cc0066e54ee1908f0e63971eb883b639fa3dec1494f"
+        },
+        {
+          "path": ".agent/work/SYMBOLIC-EVOLUTION-001/runs-001/transform_anon/experiments/II.6.15b_1_0_20261126_143638/api_calls.jsonl",
+          "sha256": "844a5af825feab5643ce212d5282a6fed5652aacff65367b18b58251e0e1e542"
+        },
+        {
+          "path": ".agent/work/SYMBOLIC-EVOLUTION-001/runs-001/transform_anon/experiments/II.6.15b_1_0_20261126_143638/nodes.jsonl",
+          "sha256": "05d9c75dfe63bc5dc283570010c68d4b0d5c3b6f6b59b9f9db406a9c0a813511"
+        },
+        {
+          "path": ".agent/work/SYMBOLIC-EVOLUTION-001/runs-001/transform_anon/experiments/II.6.15b_1_0_20261126_143638/response.jsonl",
+          "sha256": "9c9ee1957745be3738b1ea1661d9a5ca8d32bc0c8bccbf51bf66240a37643c3a"
+        },
+        {
+          "path": ".agent/work/SYMBOLIC-EVOLUTION-001/runs-001/transform_anon/experiments/II.6.15b_1_0_20261126_143638/result.json",
+          "sha256": "785c1dbc44534d135663e860a82fcbd86ca316a1e0c79edcb76e025df4d944a4"
+        },
+        {
+          "path": ".agent/work/SYMBOLIC-EVOLUTION-001/runs-001/transform_anon/experiments/II.6.15b_1_0_20261126_143638/result.jsonl",
+          "sha256": "df93538327e83d22ae556e9ac8713dafc8723e2f5dbe9f1c2b7fc3dac4a6aed6"
+        },
+        {
+          "path": ".agent/work/SYMBOLIC-EVOLUTION-001/runs-001/transform_anon/experiments/II.6.15b_1_0_20261126_143638/run.json",
+          "sha256": "7487473326ac01a49498aa6280adb0472de0bd26a569c9afd43ae9842d2109cf"
+        },
+        {
+          "path": ".agent/work/SYMBOLIC-EVOLUTION-001/runs-001/transform_anon/experiments/II.6.15b_1_0_20261126_143638/tool_calls.jsonl",
+          "sha256": "2369aa7f70e53ce315b06edfcabdb1198fba5a1ecb199a4d951725af74eb3d4c"
+        },
+        {
+          "path": ".agent/work/SYMBOLIC-EVOLUTION-001/runs-001/transform_anon/info.log",
+          "sha256": "98b4b6408234ab8a1354a60c349d374f5f397a2ecb256226a137546b1cb1e50c"
+        },
+        {
+          "path": ".agent/work/SYMBOLIC-EVOLUTION-001/runs-001/transform_anon/native.log",
+          "sha256": "4266f2bc199b2373c37d6f7a5b76bd9d73b7f56dd66cb8726b7f82fe7458fd1d"
+        },
+        {
+          "path": ".agent/work/SYMBOLIC-EVOLUTION-001/runs-001/transform_anon/results/lsrtransform_II.6.15b_1_0.jsonl",
+          "sha256": "87fec7ebaa5f87716beda092841219b5d6c248460bb6625ae2ba248d67a47b25"
+        },
+        {
+          "path": ".agent/work/SYMBOLIC-EVOLUTION-001/runs-001/transform_anon/summary/all.json",
+          "sha256": "d2d02c0913e746c0077f4619c25b485c2a7de97a10af77ac194062afb3e50b1b"
+        },
+        {
+          "path": ".agent/work/SYMBOLIC-EVOLUTION-001/runs-001/transform_anon/summary/lsrtransform.json",
+          "sha256": "d2d02c0913e746c0077f4619c25b485c2a7de97a10af77ac194062afb3e50b1b"
+        },
+        {
+          "path": ".agent/work/SYMBOLIC-EVOLUTION-001/runs-001/transform_anon/verification.json",
+          "sha256": "c7fe84db521210eeda72c830b7cc6519845c0b8f90dc8957a865ccc12967ef47"
+        }
+      ]
+    }
+  ],
+  "formal_paper_reproduction": false,
+  "formal_six_axis_ready": false,
+  "dataset_manifest_sha256": "de1a14a675853004ccc899683a2537d06ae1b0a95040791c4584133239ef1ce6",
+  "config": {
+    "task_id": "SYMBOLIC-EVOLUTION-001",
+    "upstream_revision": "67d57b5e6cbf67c14644797f3b788d0e75a9dd16",
+    "dataset_revision": "4f22d48100d94125d3af1e7bd40897fcc7f9597d",
+    "provider": "deepseek",
+    "model": "commandcode-cliproxyapi/deepseek/deepseek-v4.1-flash",
+    "endpoint": "https://api.bosspanel.top/v1",
+    "thinking": {
+      "type": "enabled"
+    },
+    "reasoning_effort": "high",
+    "max_tokens": 65536,
+    "request_timeout_seconds": 900,
+    "seed": 26091320,
+    "split_random_state": 42,
+    "validation_fraction": 0.2,
+    "R": 1,
+    "C": 1,
+    "L": 5,
+    "K": 1,
+    "tools": [
+      "statistics_analysis",
+      "relationship_analysis",
+      "read_skill",
+      "evaluate_formula",
+      "submit_formula",
+      "constant_fit",
+      "call_pysr",
+      "call_sindy",
+      "code_executor"
+    ],
+    "cases": [
+      {
+        "id": "synth",
+        "dataset": "bio_pop_growth",
+        "problem": "BPG0",
+        "anonymize": false
+      },
+      {
+        "id": "transform",
+        "dataset": "lsrtransform",
+        "problem": "II.6.15b_1_0",
+        "anonymize": false
+      },
+      {
+        "id": "transform_anon",
+        "dataset": "lsrtransform",
+        "problem": "II.6.15b_1_0",
+        "anonymize": true
+      }
+    ],
+    "formal_paper_reproduction": false,
+    "paper_refinement_steps": 30,
+    "scope": "使用每项最多五轮的真实接入验收，验证原生搜索和三种数据条件；模型与预算独立记录。"
+  }
+}

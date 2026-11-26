@@ -1,0 +1,148 @@
+{
+  "problem": "BPG0",
+  "input_split": "official_train_only",
+  "seed": 26091320,
+  "landlock_abi": 4,
+  "tools": [
+    {
+      "tool": "statistics_analysis",
+      "seconds": 0.0033242329955101013,
+      "ok": true,
+      "is_candidate": false,
+      "formula": null,
+      "result_keys": [
+        "statistics",
+        "config",
+        "exceptions"
+      ]
+    },
+    {
+      "tool": "relationship_analysis",
+      "seconds": 0.013600738951936364,
+      "ok": true,
+      "is_candidate": false,
+      "formula": null,
+      "result_keys": [
+        "target",
+        "relationships",
+        "exceptions",
+        "analysis_settings"
+      ]
+    },
+    {
+      "tool": "read_skill",
+      "seconds": 0.006664810003712773,
+      "ok": true,
+      "is_candidate": false,
+      "formula": null,
+      "result_keys": [
+        "content"
+      ]
+    },
+    {
+      "tool": "evaluate_formula",
+      "seconds": 0.016003892989829183,
+      "ok": true,
+      "is_candidate": true,
+      "formula": "param('a', value=-0.18354880248973532) * t + param('b', value=6.956184551577102)",
+      "result_keys": [
+        "formula",
+        "target_expression",
+        "is_candidate",
+        "candidate_ineligibility_reasons",
+        "data_split_results",
+        "parameters_optimized",
+        "fitted_parameters",
+        "training_samples"
+      ]
+    },
+    {
+      "tool": "submit_formula",
+      "seconds": 0.01689877698663622,
+      "ok": true,
+      "is_candidate": true,
+      "formula": "param('a', value=-0.18354883454583684) * t + param('b', value=6.956185720693694)",
+      "result_keys": [
+        "formula",
+        "target_expression",
+        "is_candidate",
+        "candidate_ineligibility_reasons",
+        "data_split_results",
+        "parameters_optimized",
+        "fitted_parameters",
+        "training_samples"
+      ]
+    },
+    {
+      "tool": "constant_fit",
+      "seconds": 0.0011903729755431414,
+      "ok": true,
+      "is_candidate": false,
+      "formula": null,
+      "result_keys": [
+        "target_expression",
+        "primary_metric",
+        "numbers",
+        "pareto_front",
+        "evaluated_combinations",
+        "invalid_combinations",
+        "total_combinations",
+        "near_relative_tolerance"
+      ]
+    },
+    {
+      "tool": "call_sindy",
+      "seconds": 0.26661097910255194,
+      "ok": true,
+      "is_candidate": true,
+      "formula": "15.603 - 0.147 * P",
+      "result_keys": [
+        "formula",
+        "target_expression",
+        "is_candidate",
+        "candidate_ineligibility_reasons",
+        "data_split_results",
+        "config",
+        "exceptions"
+      ]
+    },
+    {
+      "tool": "code_executor",
+      "seconds": 1.104151290957816,
+      "ok": true,
+      "is_candidate": false,
+      "formula": null,
+      "result_keys": [
+        "stdout",
+        "stderr",
+        "duration",
+        "cpu_seconds",
+        "peak_memory_bytes",
+        "timeout_seconds",
+        "memory_limit_mb",
+        "output_limit_bytes"
+      ]
+    },
+    {
+      "tool": "call_pysr",
+      "seconds": 192.39573768503033,
+      "ok": true,
+      "is_candidate": true,
+      "formula": "(P + 1.2718232) * (P * -0.010077342 + 1.0214602)",
+      "result_keys": [
+        "formula",
+        "target_expression",
+        "is_candidate",
+        "candidate_ineligibility_reasons",
+        "data_split_results",
+        "method",
+        "all_formulas",
+        "config",
+        "exceptions",
+        "retry_hint"
+      ]
+    }
+  ],
+  "paid_requests": 0,
+  "training_sha256": "9d8509ebdacf5b79529de1c16536b68aecf8f917bfd2034c20bcd0180ccdf78f"
+}

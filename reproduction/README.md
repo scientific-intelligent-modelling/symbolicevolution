@@ -8,6 +8,8 @@
 - `check_tools.py`、`tool-verification.json`：使用官方 BPG0 训练集验证九项真实工具。
 - `run_acceptance.py`、`run_acceptance.sh`：调用上游 benchmark，保留原生搜索记录和最终评价。
 - `requirements-tested.txt`：验证环境的 Python 依赖版本。
+- `collect_evidence.py`、`acceptance-evidence/`：按照原生验证 MSE 顺序恢复五条时间记录，重新计算并核验三项最终指标，保存来源 SHA256 和未完成的六轴评价清单。
+- `inspect_runs.py`：读取已有原生记录，显示模型轮次与工具执行状态。
 
 ## 环境与数据
 
@@ -44,3 +46,17 @@ PYTHON_BIN="$PWD/.venv/bin/python" bash reproduction/run_acceptance.sh \
 输出包括输入与源码版本、原生日志、`nodes.jsonl`、`tool_calls.jsonl`、`response.jsonl`、候选公式及最终 ID/OOD 和符号评价。训练期间 Agent 仅获取官方训练数据，按固定 80%/20% 划分拟合与验证数据。最终模型沿用上游的验证 MSE 选择顺序。
 
 本配置用于验证完整运行流程。论文主配置为 30 轮、DeepSeek v4 Flash 0731；当前模型及搜索预算不同，结果不能作为论文分数的同条件复现。三项单种子验证也不能提供完整六轴评测。
+
+## 已验证结果
+
+2026-11-26，运行源码为 `9df1887`，九项真实工具与 33 项原生沙箱测试通过。三项原生 benchmark 均正常结束，完整原始记录保存在 `.agent/work/SYMBOLIC-EVOLUTION-001/runs-001/`。
+
+| 条件 | 题目 | 搜索轮次 | 总耗时（秒） | ID R² | OOD R² | 符号等价 |
+|---|---|---:|---:|---:|---:|---|
+| Synth | BPG0 | 5 | 111.55 | 0.999892 | 0.994646 | 否 |
+| Transform | II.6.15b_1_0 | 5 | 66.64 | 0.999791 | 无官方分区 | 否 |
+| Transform Anon | II.6.15b_1_0 | 5 | 126.29 | 0.102614 | 无官方分区 | 否 |
+
+耗时包含模型搜索和最终评价。匿名条件的两次模型生成分析程序出现类型错误、内存不足，错误已返回给 Agent 并保留；后续搜索仍成功生成候选和最终结果。当前结果只说明流程能够完成，五轮下三项均未恢复等价公式。
+
+逐分钟记录严格使用该时刻已经产生的候选。前期没有候选的时间点保留为空，不能用结束公式补充。SYM/MIN 的逐分钟裁决、EFF 完整评分和跨 seed STAB 明确登记为 unresolved；上游最终裁决的 Token 用量没有写入原生 benchmark 文件，该字段也保留为未知。

@@ -1,0 +1,47 @@
+[
+  {
+    "logical_key": "clean/sr_harness/synth:BPG0/seed26091320/minute1",
+    "reasons": [
+      "minute SYM/MIN semantic judgments not collected",
+      "EFF scoring profile not configured",
+      "single seed cannot establish STAB",
+      "no candidate available at this timestamp"
+    ]
+  },
+  {
+    "logical_key": "clean/sr_harness/synth:BPG0/seed26091320/minute2",
+    "reasons": [
+      "minute SYM/MIN semantic judgments not collected",
+      "EFF scoring profile not configured",
+      "single seed cannot establish STAB"
+    ]
+  },
+  {
+    "logical_key": "clean/sr_harness/transform:II.6.15b_1_0/seed26091320/minute1",
+    "reasons": [
+      "minute SYM/MIN semantic judgments not collected",
+      "EFF scoring profile not configured",
+      "single seed cannot establish STAB",
+      "official Transform input has no OOD split"
+    ]
+  },
+  {
+    "logical_key": "clean/sr_harness/transform_anon:II.6.15b_1_0/seed26091320/minute1",
+    "reasons": [
+      "minute SYM/MIN semantic judgments not collected",
+      "EFF scoring profile not configured",
+      "single seed cannot establish STAB",
+      "no candidate available at this timestamp",
+      "official Transform input has no OOD split"
+    ]
+  },
+  {
+    "logical_key": "clean/sr_harness/transform_anon:II.6.15b_1_0/seed26091320/minute2",
+    "reasons": [
+      "minute SYM/MIN semantic judgments not collected",
+      "EFF scoring profile not configured",
+      "single seed cannot establish STAB",
+      "official Transform input has no OOD split"
+    ]
+  }
+]

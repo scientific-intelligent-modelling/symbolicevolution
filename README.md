@@ -2,6 +2,8 @@
 
 [English](README.md) | [简体中文](README.zh.md)
 
+**SymbolicEvolution fork:** [Setup, data validation, and verified experiments](reproduction/README.md). The workspace includes checks for all 240 original LLM-SRBench problems and three five-round functional runs using DeepSeek v4.1 Flash; the upstream paper results below retain their original experimental settings.
+
 [![GitHub](https://img.shields.io/github/stars/yuzhTHU/SRHarness?style=flat&logo=github&label=GitHub)](https://github.com/yuzhTHU/SRHarness)
 [![PyPI](https://img.shields.io/pypi/v/sr-harness?logo=pypi&logoColor=white)](https://pypi.org/project/sr-harness/)
 [![Docker](https://img.shields.io/docker/v/yumeoww/sr-harness?sort=semver&logo=docker&logoColor=white&label=Docker)](https://hub.docker.com/r/yumeoww/sr-harness)
