@@ -1,0 +1,2508 @@
+{
+  "task_id": "SRH-DEEPSEEK-001",
+  "upstream_revision": "67d57b5e6cbf67c14644797f3b788d0e75a9dd16",
+  "dataset_revision": "4f22d48100d94125d3af1e7bd40897fcc7f9597d",
+  "provider": "deepseek",
+  "model": "commandcode-cliproxyapi/deepseek/deepseek-v4.1-flash",
+  "endpoint": "https://api.bosspanel.top/v1",
+  "thinking": {
+    "type": "enabled"
+  },
+  "reasoning_effort": "high",
+  "max_tokens": 65536,
+  "request_timeout_seconds": 900,
+  "seed": 26091320,
+  "split_random_state": 42,
+  "validation_fraction": 0.2,
+  "R": 1,
+  "C": 1,
+  "L": 30,
+  "K": 1,
+  "concurrency": 4,
+  "process_threads": 2,
+  "max_job_attempts": 1,
+  "tools": [
+    "statistics_analysis",
+    "relationship_analysis",
+    "read_skill",
+    "evaluate_formula",
+    "submit_formula",
+    "constant_fit",
+    "call_pysr",
+    "call_sindy",
+    "code_executor"
+  ],
+  "counts": {
+    "lsrtransform": 111,
+    "bio_pop_growth": 24,
+    "chem_react": 36,
+    "matsci": 25,
+    "phys_osc": 44
+  },
+  "omitted": [],
+  "cases": [
+    {
+      "id": "transform--lsrtransform--II.6.15b_1_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "II.6.15b_1_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--II.6.15b_1_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "II.6.15b_1_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--II.6.15a_1_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "II.6.15a_1_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--II.6.15a_1_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "II.6.15a_1_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--II.36.38_1_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "II.36.38_1_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--II.36.38_1_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "II.36.38_1_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--II.15.5_0_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "II.15.5_0_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--II.15.5_0_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "II.15.5_0_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--I.48.2_1_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "I.48.2_1_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--I.48.2_1_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "I.48.2_1_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--II.35.21_2_1",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "II.35.21_2_1",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--II.35.21_2_1",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "II.35.21_2_1",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--II.35.18_0_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "II.35.18_0_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--II.35.18_0_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "II.35.18_0_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--III.15.14_1_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "III.15.14_1_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--III.15.14_1_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "III.15.14_1_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--II.6.15a_2_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "II.6.15a_2_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--II.6.15a_2_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "II.6.15a_2_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--II.13.23_1_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "II.13.23_1_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--II.13.23_1_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "II.13.23_1_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--I.24.6_3_1",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "I.24.6_3_1",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--I.24.6_3_1",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "I.24.6_3_1",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--I.32.5_1_1",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "I.32.5_1_1",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--I.32.5_1_1",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "I.32.5_1_1",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--I.32.5_0_1",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "I.32.5_0_1",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--I.32.5_0_1",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "I.32.5_0_1",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--III.9.52_0_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "III.9.52_0_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--III.9.52_0_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "III.9.52_0_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--III.19.51_1_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "III.19.51_1_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--III.19.51_1_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "III.19.51_1_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--II.27.18_1_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "II.27.18_1_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--II.27.18_1_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "II.27.18_1_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--II.37.1_0_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "II.37.1_0_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--II.37.1_0_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "II.37.1_0_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--I.43.43_0_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "I.43.43_0_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--I.43.43_0_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "I.43.43_0_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--I.24.6_1_1",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "I.24.6_1_1",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--I.24.6_1_1",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "I.24.6_1_1",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--II.24.17_0_1",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "II.24.17_0_1",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--II.24.17_0_1",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "II.24.17_0_1",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--II.36.38_7_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "II.36.38_7_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--II.36.38_7_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "II.36.38_7_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--II.11.3_3_1",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "II.11.3_3_1",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--II.11.3_3_1",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "II.11.3_3_1",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--II.15.4_1_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "II.15.4_1_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--II.15.4_1_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "II.15.4_1_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--III.10.19_1_1",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "III.10.19_1_1",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--III.10.19_1_1",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "III.10.19_1_1",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--II.36.38_5_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "II.36.38_5_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--II.36.38_5_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "II.36.38_5_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--I.12.4_2_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "I.12.4_2_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--I.12.4_2_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "I.12.4_2_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--I.24.6_2_1",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "I.24.6_2_1",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--I.24.6_2_1",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "I.24.6_2_1",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--I.43.43_3_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "I.43.43_3_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--I.43.43_3_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "I.43.43_3_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--III.15.12_0_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "III.15.12_0_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--III.15.12_0_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "III.15.12_0_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--II.37.1_2_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "II.37.1_2_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--II.37.1_2_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "II.37.1_2_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--II.34.29a_2_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "II.34.29a_2_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--II.34.29a_2_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "II.34.29a_2_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--II.21.32_2_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "II.21.32_2_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--II.21.32_2_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "II.21.32_2_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--II.24.17_2_1",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "II.24.17_2_1",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--II.24.17_2_1",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "II.24.17_2_1",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--I.32.17_4_3",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "I.32.17_4_3",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--I.32.17_4_3",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "I.32.17_4_3",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--II.34.2_1_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "II.34.2_1_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--II.34.2_1_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "II.34.2_1_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--I.32.17_2_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "I.32.17_2_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--I.32.17_2_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "I.32.17_2_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--I.11.19_2_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "I.11.19_2_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--I.11.19_2_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "I.11.19_2_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--I.37.4_1_1",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "I.37.4_1_1",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--I.37.4_1_1",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "I.37.4_1_1",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--III.10.19_3_1",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "III.10.19_3_1",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--III.10.19_3_1",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "III.10.19_3_1",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--II.13.34_1_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "II.13.34_1_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--II.13.34_1_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "II.13.34_1_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--II.11.27_0_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "II.11.27_0_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--II.11.27_0_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "II.11.27_0_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--I.29.16_0_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "I.29.16_0_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--I.29.16_0_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "I.29.16_0_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--II.24.17_1_1",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "II.24.17_1_1",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--II.24.17_1_1",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "II.24.17_1_1",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--II.6.15a_3_1",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "II.6.15a_3_1",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--II.6.15a_3_1",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "II.6.15a_3_1",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--III.12.43_0_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "III.12.43_0_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--III.12.43_0_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "III.12.43_0_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--II.11.28_0_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "II.11.28_0_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--II.11.28_0_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "II.11.28_0_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--II.11.3_4_1",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "II.11.3_4_1",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--II.11.3_4_1",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "II.11.3_4_1",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--I.12.2_3_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "I.12.2_3_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--I.12.2_3_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "I.12.2_3_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--II.6.15a_5_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "II.6.15a_5_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--II.6.15a_5_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "II.6.15a_5_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--III.15.27_1_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "III.15.27_1_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--III.15.27_1_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "III.15.27_1_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--I.15.1_1_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "I.15.1_1_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--I.15.1_1_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "I.15.1_1_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--III.13.18_1_1",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "III.13.18_1_1",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--III.13.18_1_1",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "III.13.18_1_1",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--II.35.18_3_1",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "II.35.18_3_1",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--II.35.18_3_1",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "II.35.18_3_1",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--II.36.38_3_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "II.36.38_3_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--II.36.38_3_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "II.36.38_3_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--I.13.12_3_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "I.13.12_3_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--I.13.12_3_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "I.13.12_3_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--I.32.17_5_3",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "I.32.17_5_3",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--I.32.17_5_3",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "I.32.17_5_3",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--I.29.16_1_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "I.29.16_1_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--I.29.16_1_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "I.29.16_1_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--III.17.37_1_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "III.17.37_1_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--III.17.37_1_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "III.17.37_1_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--II.6.15a_4_1",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "II.6.15a_4_1",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--II.6.15a_4_1",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "II.6.15a_4_1",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--I.11.19_4_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "I.11.19_4_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--I.11.19_4_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "I.11.19_4_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--II.35.18_2_1",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "II.35.18_2_1",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--II.35.18_2_1",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "II.35.18_2_1",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--II.11.20_1_1",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "II.11.20_1_1",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--II.11.20_1_1",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "II.11.20_1_1",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--II.11.17_5_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "II.11.17_5_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--II.11.17_5_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "II.11.17_5_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--I.44.4_4_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "I.44.4_4_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--I.44.4_4_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "I.44.4_4_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--II.34.29b_3_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "II.34.29b_3_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--II.34.29b_3_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "II.34.29b_3_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--II.27.16_2_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "II.27.16_2_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--II.27.16_2_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "II.27.16_2_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--II.34.29b_0_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "II.34.29b_0_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--II.34.29b_0_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "II.34.29b_0_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--I.11.19_0_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "I.11.19_0_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--I.11.19_0_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "I.11.19_0_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--III.10.19_2_1",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "III.10.19_2_1",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--III.10.19_2_1",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "III.10.19_2_1",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--II.8.31_1_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "II.8.31_1_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--II.8.31_1_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "II.8.31_1_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--II.11.17_4_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "II.11.17_4_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--II.11.17_4_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "II.11.17_4_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--II.36.38_4_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "II.36.38_4_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--II.36.38_4_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "II.36.38_4_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--II.6.15b_3_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "II.6.15b_3_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--II.6.15b_3_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "II.6.15b_3_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--II.34.29b_4_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "II.34.29b_4_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--II.34.29b_4_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "II.34.29b_4_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--III.21.20_2_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "III.21.20_2_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--III.21.20_2_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "III.21.20_2_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--II.35.18_4_1",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "II.35.18_4_1",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--II.35.18_4_1",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "II.35.18_4_1",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--I.30.3_0_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "I.30.3_0_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--I.30.3_0_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "I.30.3_0_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--I.10.7_1_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "I.10.7_1_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--I.10.7_1_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "I.10.7_1_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--II.11.27_1_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "II.11.27_1_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--II.11.27_1_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "II.11.27_1_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--I.44.4_2_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "I.44.4_2_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--I.44.4_2_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "I.44.4_2_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--I.34.1_2_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "I.34.1_2_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--I.34.1_2_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "I.34.1_2_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--I.37.4_0_1",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "I.37.4_0_1",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--I.37.4_0_1",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "I.37.4_0_1",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--I.11.19_3_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "I.11.19_3_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--I.11.19_3_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "I.11.19_3_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--II.11.27_3_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "II.11.27_3_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--II.11.27_3_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "II.11.27_3_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--III.21.20_3_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "III.21.20_3_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--III.21.20_3_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "III.21.20_3_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--III.13.18_0_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "III.13.18_0_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--III.13.18_0_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "III.13.18_0_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--I.27.6_2_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "I.27.6_2_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--I.27.6_2_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "I.27.6_2_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--III.4.33_3_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "III.4.33_3_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--III.4.33_3_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "III.4.33_3_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--I.11.19_1_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "I.11.19_1_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--I.11.19_1_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "I.11.19_1_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--II.37.1_1_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "II.37.1_1_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--II.37.1_1_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "II.37.1_1_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--II.36.38_0_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "II.36.38_0_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--II.36.38_0_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "II.36.38_0_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--III.9.52_1_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "III.9.52_1_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--III.9.52_1_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "III.9.52_1_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--II.11.3_2_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "II.11.3_2_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--II.11.3_2_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "II.11.3_2_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--I.34.14_2_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "I.34.14_2_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--I.34.14_2_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "I.34.14_2_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--II.21.32_3_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "II.21.32_3_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--II.21.32_3_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "II.21.32_3_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--I.11.19_5_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "I.11.19_5_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--I.11.19_5_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "I.11.19_5_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--III.15.27_2_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "III.15.27_2_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--III.15.27_2_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "III.15.27_2_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--II.34.29b_2_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "II.34.29b_2_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--II.34.29b_2_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "II.34.29b_2_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--II.3.24_1_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "II.3.24_1_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--II.3.24_1_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "II.3.24_1_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--II.11.17_2_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "II.11.17_2_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--II.11.17_2_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "II.11.17_2_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--I.50.26_3_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "I.50.26_3_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--I.50.26_3_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "I.50.26_3_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--I.32.17_3_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "I.32.17_3_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--I.32.17_3_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "I.32.17_3_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--III.19.51_3_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "III.19.51_3_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--III.19.51_3_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "III.19.51_3_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--I.40.1_4_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "I.40.1_4_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--I.40.1_4_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "I.40.1_4_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--I.15.3t_0_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "I.15.3t_0_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--I.15.3t_0_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "I.15.3t_0_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--II.15.5_1_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "II.15.5_1_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--II.15.5_1_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "II.15.5_1_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--I.50.26_0_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "I.50.26_0_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--I.50.26_0_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "I.50.26_0_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--III.17.37_0_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "III.17.37_0_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--III.17.37_0_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "III.17.37_0_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--II.11.17_0_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "II.11.17_0_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--II.11.17_0_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "II.11.17_0_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--I.24.6_0_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "I.24.6_0_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--I.24.6_0_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "I.24.6_0_0",
+      "anonymize": true
+    },
+    {
+      "id": "transform--lsrtransform--II.11.3_0_0",
+      "condition": "transform",
+      "dataset": "lsrtransform",
+      "problem": "II.11.3_0_0",
+      "anonymize": false
+    },
+    {
+      "id": "transform_anon--lsrtransform--II.11.3_0_0",
+      "condition": "transform_anon",
+      "dataset": "lsrtransform",
+      "problem": "II.11.3_0_0",
+      "anonymize": true
+    },
+    {
+      "id": "synth--bio_pop_growth--BPG0",
+      "condition": "synth",
+      "dataset": "bio_pop_growth",
+      "problem": "BPG0",
+      "anonymize": false
+    },
+    {
+      "id": "synth--bio_pop_growth--BPG1",
+      "condition": "synth",
+      "dataset": "bio_pop_growth",
+      "problem": "BPG1",
+      "anonymize": false
+    },
+    {
+      "id": "synth--bio_pop_growth--BPG2",
+      "condition": "synth",
+      "dataset": "bio_pop_growth",
+      "problem": "BPG2",
+      "anonymize": false
+    },
+    {
+      "id": "synth--bio_pop_growth--BPG3",
+      "condition": "synth",
+      "dataset": "bio_pop_growth",
+      "problem": "BPG3",
+      "anonymize": false
+    },
+    {
+      "id": "synth--bio_pop_growth--BPG4",
+      "condition": "synth",
+      "dataset": "bio_pop_growth",
+      "problem": "BPG4",
+      "anonymize": false
+    },
+    {
+      "id": "synth--bio_pop_growth--BPG5",
+      "condition": "synth",
+      "dataset": "bio_pop_growth",
+      "problem": "BPG5",
+      "anonymize": false
+    },
+    {
+      "id": "synth--bio_pop_growth--BPG6",
+      "condition": "synth",
+      "dataset": "bio_pop_growth",
+      "problem": "BPG6",
+      "anonymize": false
+    },
+    {
+      "id": "synth--bio_pop_growth--BPG7",
+      "condition": "synth",
+      "dataset": "bio_pop_growth",
+      "problem": "BPG7",
+      "anonymize": false
+    },
+    {
+      "id": "synth--bio_pop_growth--BPG8",
+      "condition": "synth",
+      "dataset": "bio_pop_growth",
+      "problem": "BPG8",
+      "anonymize": false
+    },
+    {
+      "id": "synth--bio_pop_growth--BPG9",
+      "condition": "synth",
+      "dataset": "bio_pop_growth",
+      "problem": "BPG9",
+      "anonymize": false
+    },
+    {
+      "id": "synth--bio_pop_growth--BPG10",
+      "condition": "synth",
+      "dataset": "bio_pop_growth",
+      "problem": "BPG10",
+      "anonymize": false
+    },
+    {
+      "id": "synth--bio_pop_growth--BPG11",
+      "condition": "synth",
+      "dataset": "bio_pop_growth",
+      "problem": "BPG11",
+      "anonymize": false
+    },
+    {
+      "id": "synth--bio_pop_growth--BPG12",
+      "condition": "synth",
+      "dataset": "bio_pop_growth",
+      "problem": "BPG12",
+      "anonymize": false
+    },
+    {
+      "id": "synth--bio_pop_growth--BPG13",
+      "condition": "synth",
+      "dataset": "bio_pop_growth",
+      "problem": "BPG13",
+      "anonymize": false
+    },
+    {
+      "id": "synth--bio_pop_growth--BPG14",
+      "condition": "synth",
+      "dataset": "bio_pop_growth",
+      "problem": "BPG14",
+      "anonymize": false
+    },
+    {
+      "id": "synth--bio_pop_growth--BPG15",
+      "condition": "synth",
+      "dataset": "bio_pop_growth",
+      "problem": "BPG15",
+      "anonymize": false
+    },
+    {
+      "id": "synth--bio_pop_growth--BPG16",
+      "condition": "synth",
+      "dataset": "bio_pop_growth",
+      "problem": "BPG16",
+      "anonymize": false
+    },
+    {
+      "id": "synth--bio_pop_growth--BPG17",
+      "condition": "synth",
+      "dataset": "bio_pop_growth",
+      "problem": "BPG17",
+      "anonymize": false
+    },
+    {
+      "id": "synth--bio_pop_growth--BPG18",
+      "condition": "synth",
+      "dataset": "bio_pop_growth",
+      "problem": "BPG18",
+      "anonymize": false
+    },
+    {
+      "id": "synth--bio_pop_growth--BPG19",
+      "condition": "synth",
+      "dataset": "bio_pop_growth",
+      "problem": "BPG19",
+      "anonymize": false
+    },
+    {
+      "id": "synth--bio_pop_growth--BPG20",
+      "condition": "synth",
+      "dataset": "bio_pop_growth",
+      "problem": "BPG20",
+      "anonymize": false
+    },
+    {
+      "id": "synth--bio_pop_growth--BPG21",
+      "condition": "synth",
+      "dataset": "bio_pop_growth",
+      "problem": "BPG21",
+      "anonymize": false
+    },
+    {
+      "id": "synth--bio_pop_growth--BPG22",
+      "condition": "synth",
+      "dataset": "bio_pop_growth",
+      "problem": "BPG22",
+      "anonymize": false
+    },
+    {
+      "id": "synth--bio_pop_growth--BPG23",
+      "condition": "synth",
+      "dataset": "bio_pop_growth",
+      "problem": "BPG23",
+      "anonymize": false
+    },
+    {
+      "id": "synth--chem_react--CRK0",
+      "condition": "synth",
+      "dataset": "chem_react",
+      "problem": "CRK0",
+      "anonymize": false
+    },
+    {
+      "id": "synth--chem_react--CRK1",
+      "condition": "synth",
+      "dataset": "chem_react",
+      "problem": "CRK1",
+      "anonymize": false
+    },
+    {
+      "id": "synth--chem_react--CRK2",
+      "condition": "synth",
+      "dataset": "chem_react",
+      "problem": "CRK2",
+      "anonymize": false
+    },
+    {
+      "id": "synth--chem_react--CRK3",
+      "condition": "synth",
+      "dataset": "chem_react",
+      "problem": "CRK3",
+      "anonymize": false
+    },
+    {
+      "id": "synth--chem_react--CRK4",
+      "condition": "synth",
+      "dataset": "chem_react",
+      "problem": "CRK4",
+      "anonymize": false
+    },
+    {
+      "id": "synth--chem_react--CRK5",
+      "condition": "synth",
+      "dataset": "chem_react",
+      "problem": "CRK5",
+      "anonymize": false
+    },
+    {
+      "id": "synth--chem_react--CRK6",
+      "condition": "synth",
+      "dataset": "chem_react",
+      "problem": "CRK6",
+      "anonymize": false
+    },
+    {
+      "id": "synth--chem_react--CRK7",
+      "condition": "synth",
+      "dataset": "chem_react",
+      "problem": "CRK7",
+      "anonymize": false
+    },
+    {
+      "id": "synth--chem_react--CRK8",
+      "condition": "synth",
+      "dataset": "chem_react",
+      "problem": "CRK8",
+      "anonymize": false
+    },
+    {
+      "id": "synth--chem_react--CRK9",
+      "condition": "synth",
+      "dataset": "chem_react",
+      "problem": "CRK9",
+      "anonymize": false
+    },
+    {
+      "id": "synth--chem_react--CRK10",
+      "condition": "synth",
+      "dataset": "chem_react",
+      "problem": "CRK10",
+      "anonymize": false
+    },
+    {
+      "id": "synth--chem_react--CRK11",
+      "condition": "synth",
+      "dataset": "chem_react",
+      "problem": "CRK11",
+      "anonymize": false
+    },
+    {
+      "id": "synth--chem_react--CRK12",
+      "condition": "synth",
+      "dataset": "chem_react",
+      "problem": "CRK12",
+      "anonymize": false
+    },
+    {
+      "id": "synth--chem_react--CRK13",
+      "condition": "synth",
+      "dataset": "chem_react",
+      "problem": "CRK13",
+      "anonymize": false
+    },
+    {
+      "id": "synth--chem_react--CRK14",
+      "condition": "synth",
+      "dataset": "chem_react",
+      "problem": "CRK14",
+      "anonymize": false
+    },
+    {
+      "id": "synth--chem_react--CRK15",
+      "condition": "synth",
+      "dataset": "chem_react",
+      "problem": "CRK15",
+      "anonymize": false
+    },
+    {
+      "id": "synth--chem_react--CRK16",
+      "condition": "synth",
+      "dataset": "chem_react",
+      "problem": "CRK16",
+      "anonymize": false
+    },
+    {
+      "id": "synth--chem_react--CRK17",
+      "condition": "synth",
+      "dataset": "chem_react",
+      "problem": "CRK17",
+      "anonymize": false
+    },
+    {
+      "id": "synth--chem_react--CRK18",
+      "condition": "synth",
+      "dataset": "chem_react",
+      "problem": "CRK18",
+      "anonymize": false
+    },
+    {
+      "id": "synth--chem_react--CRK19",
+      "condition": "synth",
+      "dataset": "chem_react",
+      "problem": "CRK19",
+      "anonymize": false
+    },
+    {
+      "id": "synth--chem_react--CRK20",
+      "condition": "synth",
+      "dataset": "chem_react",
+      "problem": "CRK20",
+      "anonymize": false
+    },
+    {
+      "id": "synth--chem_react--CRK21",
+      "condition": "synth",
+      "dataset": "chem_react",
+      "problem": "CRK21",
+      "anonymize": false
+    },
+    {
+      "id": "synth--chem_react--CRK22",
+      "condition": "synth",
+      "dataset": "chem_react",
+      "problem": "CRK22",
+      "anonymize": false
+    },
+    {
+      "id": "synth--chem_react--CRK23",
+      "condition": "synth",
+      "dataset": "chem_react",
+      "problem": "CRK23",
+      "anonymize": false
+    },
+    {
+      "id": "synth--chem_react--CRK24",
+      "condition": "synth",
+      "dataset": "chem_react",
+      "problem": "CRK24",
+      "anonymize": false
+    },
+    {
+      "id": "synth--chem_react--CRK25",
+      "condition": "synth",
+      "dataset": "chem_react",
+      "problem": "CRK25",
+      "anonymize": false
+    },
+    {
+      "id": "synth--chem_react--CRK26",
+      "condition": "synth",
+      "dataset": "chem_react",
+      "problem": "CRK26",
+      "anonymize": false
+    },
+    {
+      "id": "synth--chem_react--CRK27",
+      "condition": "synth",
+      "dataset": "chem_react",
+      "problem": "CRK27",
+      "anonymize": false
+    },
+    {
+      "id": "synth--chem_react--CRK28",
+      "condition": "synth",
+      "dataset": "chem_react",
+      "problem": "CRK28",
+      "anonymize": false
+    },
+    {
+      "id": "synth--chem_react--CRK29",
+      "condition": "synth",
+      "dataset": "chem_react",
+      "problem": "CRK29",
+      "anonymize": false
+    },
+    {
+      "id": "synth--chem_react--CRK30",
+      "condition": "synth",
+      "dataset": "chem_react",
+      "problem": "CRK30",
+      "anonymize": false
+    },
+    {
+      "id": "synth--chem_react--CRK31",
+      "condition": "synth",
+      "dataset": "chem_react",
+      "problem": "CRK31",
+      "anonymize": false
+    },
+    {
+      "id": "synth--chem_react--CRK32",
+      "condition": "synth",
+      "dataset": "chem_react",
+      "problem": "CRK32",
+      "anonymize": false
+    },
+    {
+      "id": "synth--chem_react--CRK33",
+      "condition": "synth",
+      "dataset": "chem_react",
+      "problem": "CRK33",
+      "anonymize": false
+    },
+    {
+      "id": "synth--chem_react--CRK34",
+      "condition": "synth",
+      "dataset": "chem_react",
+      "problem": "CRK34",
+      "anonymize": false
+    },
+    {
+      "id": "synth--chem_react--CRK35",
+      "condition": "synth",
+      "dataset": "chem_react",
+      "problem": "CRK35",
+      "anonymize": false
+    },
+    {
+      "id": "synth--matsci--MatSci0",
+      "condition": "synth",
+      "dataset": "matsci",
+      "problem": "MatSci0",
+      "anonymize": false
+    },
+    {
+      "id": "synth--matsci--MatSci1",
+      "condition": "synth",
+      "dataset": "matsci",
+      "problem": "MatSci1",
+      "anonymize": false
+    },
+    {
+      "id": "synth--matsci--MatSci2",
+      "condition": "synth",
+      "dataset": "matsci",
+      "problem": "MatSci2",
+      "anonymize": false
+    },
+    {
+      "id": "synth--matsci--MatSci3",
+      "condition": "synth",
+      "dataset": "matsci",
+      "problem": "MatSci3",
+      "anonymize": false
+    },
+    {
+      "id": "synth--matsci--MatSci4",
+      "condition": "synth",
+      "dataset": "matsci",
+      "problem": "MatSci4",
+      "anonymize": false
+    },
+    {
+      "id": "synth--matsci--MatSci5",
+      "condition": "synth",
+      "dataset": "matsci",
+      "problem": "MatSci5",
+      "anonymize": false
+    },
+    {
+      "id": "synth--matsci--MatSci6",
+      "condition": "synth",
+      "dataset": "matsci",
+      "problem": "MatSci6",
+      "anonymize": false
+    },
+    {
+      "id": "synth--matsci--MatSci7",
+      "condition": "synth",
+      "dataset": "matsci",
+      "problem": "MatSci7",
+      "anonymize": false
+    },
+    {
+      "id": "synth--matsci--MatSci8",
+      "condition": "synth",
+      "dataset": "matsci",
+      "problem": "MatSci8",
+      "anonymize": false
+    },
+    {
+      "id": "synth--matsci--MatSci9",
+      "condition": "synth",
+      "dataset": "matsci",
+      "problem": "MatSci9",
+      "anonymize": false
+    },
+    {
+      "id": "synth--matsci--MatSci10",
+      "condition": "synth",
+      "dataset": "matsci",
+      "problem": "MatSci10",
+      "anonymize": false
+    },
+    {
+      "id": "synth--matsci--MatSci11",
+      "condition": "synth",
+      "dataset": "matsci",
+      "problem": "MatSci11",
+      "anonymize": false
+    },
+    {
+      "id": "synth--matsci--MatSci12",
+      "condition": "synth",
+      "dataset": "matsci",
+      "problem": "MatSci12",
+      "anonymize": false
+    },
+    {
+      "id": "synth--matsci--MatSci13",
+      "condition": "synth",
+      "dataset": "matsci",
+      "problem": "MatSci13",
+      "anonymize": false
+    },
+    {
+      "id": "synth--matsci--MatSci14",
+      "condition": "synth",
+      "dataset": "matsci",
+      "problem": "MatSci14",
+      "anonymize": false
+    },
+    {
+      "id": "synth--matsci--MatSci16",
+      "condition": "synth",
+      "dataset": "matsci",
+      "problem": "MatSci16",
+      "anonymize": false
+    },
+    {
+      "id": "synth--matsci--MatSci18",
+      "condition": "synth",
+      "dataset": "matsci",
+      "problem": "MatSci18",
+      "anonymize": false
+    },
+    {
+      "id": "synth--matsci--MatSci19",
+      "condition": "synth",
+      "dataset": "matsci",
+      "problem": "MatSci19",
+      "anonymize": false
+    },
+    {
+      "id": "synth--matsci--MatSci20",
+      "condition": "synth",
+      "dataset": "matsci",
+      "problem": "MatSci20",
+      "anonymize": false
+    },
+    {
+      "id": "synth--matsci--MatSci21",
+      "condition": "synth",
+      "dataset": "matsci",
+      "problem": "MatSci21",
+      "anonymize": false
+    },
+    {
+      "id": "synth--matsci--MatSci22",
+      "condition": "synth",
+      "dataset": "matsci",
+      "problem": "MatSci22",
+      "anonymize": false
+    },
+    {
+      "id": "synth--matsci--MatSci23",
+      "condition": "synth",
+      "dataset": "matsci",
+      "problem": "MatSci23",
+      "anonymize": false
+    },
+    {
+      "id": "synth--matsci--MatSci24",
+      "condition": "synth",
+      "dataset": "matsci",
+      "problem": "MatSci24",
+      "anonymize": false
+    },
+    {
+      "id": "synth--matsci--MatSci25",
+      "condition": "synth",
+      "dataset": "matsci",
+      "problem": "MatSci25",
+      "anonymize": false
+    },
+    {
+      "id": "synth--matsci--MatSci28",
+      "condition": "synth",
+      "dataset": "matsci",
+      "problem": "MatSci28",
+      "anonymize": false
+    },
+    {
+      "id": "synth--phys_osc--PO0",
+      "condition": "synth",
+      "dataset": "phys_osc",
+      "problem": "PO0",
+      "anonymize": false
+    },
+    {
+      "id": "synth--phys_osc--PO1",
+      "condition": "synth",
+      "dataset": "phys_osc",
+      "problem": "PO1",
+      "anonymize": false
+    },
+    {
+      "id": "synth--phys_osc--PO2",
+      "condition": "synth",
+      "dataset": "phys_osc",
+      "problem": "PO2",
+      "anonymize": false
+    },
+    {
+      "id": "synth--phys_osc--PO3",
+      "condition": "synth",
+      "dataset": "phys_osc",
+      "problem": "PO3",
+      "anonymize": false
+    },
+    {
+      "id": "synth--phys_osc--PO4",
+      "condition": "synth",
+      "dataset": "phys_osc",
+      "problem": "PO4",
+      "anonymize": false
+    },
+    {
+      "id": "synth--phys_osc--PO5",
+      "condition": "synth",
+      "dataset": "phys_osc",
+      "problem": "PO5",
+      "anonymize": false
+    },
+    {
+      "id": "synth--phys_osc--PO6",
+      "condition": "synth",
+      "dataset": "phys_osc",
+      "problem": "PO6",
+      "anonymize": false
+    },
+    {
+      "id": "synth--phys_osc--PO7",
+      "condition": "synth",
+      "dataset": "phys_osc",
+      "problem": "PO7",
+      "anonymize": false
+    },
+    {
+      "id": "synth--phys_osc--PO8",
+      "condition": "synth",
+      "dataset": "phys_osc",
+      "problem": "PO8",
+      "anonymize": false
+    },
+    {
+      "id": "synth--phys_osc--PO9",
+      "condition": "synth",
+      "dataset": "phys_osc",
+      "problem": "PO9",
+      "anonymize": false
+    },
+    {
+      "id": "synth--phys_osc--PO10",
+      "condition": "synth",
+      "dataset": "phys_osc",
+      "problem": "PO10",
+      "anonymize": false
+    },
+    {
+      "id": "synth--phys_osc--PO11",
+      "condition": "synth",
+      "dataset": "phys_osc",
+      "problem": "PO11",
+      "anonymize": false
+    },
+    {
+      "id": "synth--phys_osc--PO12",
+      "condition": "synth",
+      "dataset": "phys_osc",
+      "problem": "PO12",
+      "anonymize": false
+    },
+    {
+      "id": "synth--phys_osc--PO13",
+      "condition": "synth",
+      "dataset": "phys_osc",
+      "problem": "PO13",
+      "anonymize": false
+    },
+    {
+      "id": "synth--phys_osc--PO14",
+      "condition": "synth",
+      "dataset": "phys_osc",
+      "problem": "PO14",
+      "anonymize": false
+    },
+    {
+      "id": "synth--phys_osc--PO15",
+      "condition": "synth",
+      "dataset": "phys_osc",
+      "problem": "PO15",
+      "anonymize": false
+    },
+    {
+      "id": "synth--phys_osc--PO16",
+      "condition": "synth",
+      "dataset": "phys_osc",
+      "problem": "PO16",
+      "anonymize": false
+    },
+    {
+      "id": "synth--phys_osc--PO17",
+      "condition": "synth",
+      "dataset": "phys_osc",
+      "problem": "PO17",
+      "anonymize": false
+    },
+    {
+      "id": "synth--phys_osc--PO18",
+      "condition": "synth",
+      "dataset": "phys_osc",
+      "problem": "PO18",
+      "anonymize": false
+    },
+    {
+      "id": "synth--phys_osc--PO19",
+      "condition": "synth",
+      "dataset": "phys_osc",
+      "problem": "PO19",
+      "anonymize": false
+    },
+    {
+      "id": "synth--phys_osc--PO20",
+      "condition": "synth",
+      "dataset": "phys_osc",
+      "problem": "PO20",
+      "anonymize": false
+    },
+    {
+      "id": "synth--phys_osc--PO21",
+      "condition": "synth",
+      "dataset": "phys_osc",
+      "problem": "PO21",
+      "anonymize": false
+    },
+    {
+      "id": "synth--phys_osc--PO22",
+      "condition": "synth",
+      "dataset": "phys_osc",
+      "problem": "PO22",
+      "anonymize": false
+    },
+    {
+      "id": "synth--phys_osc--PO23",
+      "condition": "synth",
+      "dataset": "phys_osc",
+      "problem": "PO23",
+      "anonymize": false
+    },
+    {
+      "id": "synth--phys_osc--PO24",
+      "condition": "synth",
+      "dataset": "phys_osc",
+      "problem": "PO24",
+      "anonymize": false
+    },
+    {
+      "id": "synth--phys_osc--PO25",
+      "condition": "synth",
+      "dataset": "phys_osc",
+      "problem": "PO25",
+      "anonymize": false
+    },
+    {
+      "id": "synth--phys_osc--PO26",
+      "condition": "synth",
+      "dataset": "phys_osc",
+      "problem": "PO26",
+      "anonymize": false
+    },
+    {
+      "id": "synth--phys_osc--PO27",
+      "condition": "synth",
+      "dataset": "phys_osc",
+      "problem": "PO27",
+      "anonymize": false
+    },
+    {
+      "id": "synth--phys_osc--PO28",
+      "condition": "synth",
+      "dataset": "phys_osc",
+      "problem": "PO28",
+      "anonymize": false
+    },
+    {
+      "id": "synth--phys_osc--PO29",
+      "condition": "synth",
+      "dataset": "phys_osc",
+      "problem": "PO29",
+      "anonymize": false
+    },
+    {
+      "id": "synth--phys_osc--PO30",
+      "condition": "synth",
+      "dataset": "phys_osc",
+      "problem": "PO30",
+      "anonymize": false
+    },
+    {
+      "id": "synth--phys_osc--PO31",
+      "condition": "synth",
+      "dataset": "phys_osc",
+      "problem": "PO31",
+      "anonymize": false
+    },
+    {
+      "id": "synth--phys_osc--PO32",
+      "condition": "synth",
+      "dataset": "phys_osc",
+      "problem": "PO32",
+      "anonymize": false
+    },
+    {
+      "id": "synth--phys_osc--PO33",
+      "condition": "synth",
+      "dataset": "phys_osc",
+      "problem": "PO33",
+      "anonymize": false
+    },
+    {
+      "id": "synth--phys_osc--PO34",
+      "condition": "synth",
+      "dataset": "phys_osc",
+      "problem": "PO34",
+      "anonymize": false
+    },
+    {
+      "id": "synth--phys_osc--PO35",
+      "condition": "synth",
+      "dataset": "phys_osc",
+      "problem": "PO35",
+      "anonymize": false
+    },
+    {
+      "id": "synth--phys_osc--PO36",
+      "condition": "synth",
+      "dataset": "phys_osc",
+      "problem": "PO36",
+      "anonymize": false
+    },
+    {
+      "id": "synth--phys_osc--PO37",
+      "condition": "synth",
+      "dataset": "phys_osc",
+      "problem": "PO37",
+      "anonymize": false
+    },
+    {
+      "id": "synth--phys_osc--PO38",
+      "condition": "synth",
+      "dataset": "phys_osc",
+      "problem": "PO38",
+      "anonymize": false
+    },
+    {
+      "id": "synth--phys_osc--PO39",
+      "condition": "synth",
+      "dataset": "phys_osc",
+      "problem": "PO39",
+      "anonymize": false
+    },
+    {
+      "id": "synth--phys_osc--PO40",
+      "condition": "synth",
+      "dataset": "phys_osc",
+      "problem": "PO40",
+      "anonymize": false
+    },
+    {
+      "id": "synth--phys_osc--PO41",
+      "condition": "synth",
+      "dataset": "phys_osc",
+      "problem": "PO41",
+      "anonymize": false
+    },
+    {
+      "id": "synth--phys_osc--PO42",
+      "condition": "synth",
+      "dataset": "phys_osc",
+      "problem": "PO42",
+      "anonymize": false
+    },
+    {
+      "id": "synth--phys_osc--PO43",
+      "condition": "synth",
+      "dataset": "phys_osc",
+      "problem": "PO43",
+      "anonymize": false
+    }
+  ],
+  "formal_paper_reproduction": false,
+  "differences": [
+    "DeepSeek v4.1 Flash via CPA replaces paper v4 Flash 0731",
+    "high thinking with 65536 maximum output tokens replaces paper 4096 output cap",
+    "original hardware allocation was not published; this run records local shared hardware"
+  ]
+}

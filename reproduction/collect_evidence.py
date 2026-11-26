@@ -53,7 +53,7 @@ for case in config["cases"]:
     nodes = [json.loads(line) for line in nodes_path.read_text().splitlines()]
     assert nodes and all("tool_results" in node["detail"] for node in nodes)
     nodes.sort(key=lambda node: node["created_at"])
-    finished = datetime.fromisoformat(nodes[-1]["created_at"]).timestamp()
+    finished = verification.get("search_finished_at") or datetime.fromisoformat(nodes[-1]["created_at"]).timestamp()
     problem = next(item for item in load_problems(case["dataset"], str(args.data_root))
                    if item.equation_idx == case["problem"])
     if case["anonymize"]:
@@ -115,7 +115,9 @@ for case in config["cases"]:
     for split, key in (("ID", "id_metrics"), ("OOD", "ood_metrics")):
         if verification[key] is not None:
             for metric in ("mse", "nmse", "r2", "acc01"):
-                assert np.isclose(rows[-1][split]["metrics"][metric], verification[key][metric], rtol=1e-12, atol=1e-12)
+                recovered = rows[-1][split]["metrics"][metric]
+                original = verification[key][metric]
+                assert (recovered is None and original is None) or np.isclose(recovered, original, rtol=1e-12, atol=1e-12)
     responses = [json.loads(line) for line in (experiment / "response.jsonl").read_text().splitlines()]
     usage = {}
     for response in responses:
@@ -127,7 +129,8 @@ for case in config["cases"]:
     reports.append({
         **verification, "source_revision": manifest["source_revision"],
         "search_responses": len(responses), "search_token_usage": usage,
-        "judge_token_usage": None, "judge_token_status": "upstream benchmark does not persist judge usage",
+        "judge_token_usage": verification.get("judge_token_usage"),
+        "judge_token_status": "recorded" if verification.get("judge_token_usage") is not None else "not recorded",
         "minute_records": len(rows), "native_candidate_selection_replayed": True,
         "final_metrics_replayed": True,
         "native_evidence": [{"path": str(path), "sha256": sha256(path)}

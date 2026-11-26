@@ -66,6 +66,7 @@ def llm_judge_equivalence(
     )})
     api = BaseAPI.create(llm_provider, model=llm_model)
     total_usage = {'token': {}, 'price': {}}
+    requests = []
 
     def merge_usage(usage):
         for group in ('token', 'price'):
@@ -79,14 +80,19 @@ def llm_judge_equivalence(
         try:
             # Reasoning models may consume most of a 1k budget before emitting
             # the required JSON, yielding an otherwise successful empty answer.
+            request_started = time.time()
             response = api(messages, n=1, max_tokens=4096, temperature=0.0)
             for sample in response:
                 content = sample.content or ""
             merge_usage({"token": response.token_usage, "price": response.money_usage})
             usage_merged = True
+            requests.append({"started_at": request_started, "finished_at": time.time(), "ok": response.ok,
+                             "token_usage": response.token_usage, "error": response.error,
+                             "provider_usage": [item.get("usage") for item in response.extra.get("responses", [])]})
             _logger.debug(f"Response: {content!r}")
             parsed = parse_json_with_template(content, {'reason': str, 'equivalent': bool})
             parsed['usage'] = total_usage
+            parsed['requests'] = requests
             return parsed
         except Exception as e:
             if response is not None and not usage_merged and response.ok is not None:
@@ -95,7 +101,7 @@ def llm_judge_equivalence(
             time.sleep(retry_timeout)
     else:
         _logger.warning(f"Failed to parse LLM response after {max_retry} attempts.")
-        return {'equivalent': None, 'reason': f"Failed to parse LLM response after {max_retry} attempts.", 'usage': total_usage}
+        return {'equivalent': None, 'reason': f"Failed to parse LLM response after {max_retry} attempts.", 'usage': total_usage, 'requests': requests}
 
 
 def my_nsimplify(
@@ -283,6 +289,7 @@ def get_symbolic_acc(
             llm_model=llm_model,
         )
         result['llm_usage'] = llm_result.get('usage', {'token': {}, 'price': {}})
+        result['llm_requests'] = llm_result.get('requests', [])
         result['llm_judgement'] = {
             'equivalent': llm_result.get('equivalent'),
             'reason': llm_result.get('reason'),

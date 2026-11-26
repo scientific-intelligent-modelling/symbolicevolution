@@ -1,0 +1,23 @@
+{
+  "normal_search_requests_max": 10530,
+  "normal_final_judge_requests": 351,
+  "client_attempts_per_search_request": 3,
+  "client_attempts_per_final_judge_max": 9,
+  "whole_job_automatic_retries": 0,
+  "client_requests_max": 34749,
+  "search_output_tokens_extrapolated": 21488921.999999996,
+  "search_input_tokens_sensitivity": [
+    170667432.0,
+    682669728.0
+  ],
+  "cny_peak_uncached_estimate": [
+    513.24624,
+    1537.250832
+  ],
+  "price_source": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
+  "price_cny_per_million": {
+    "uncached_input_peak": 2,
+    "output_peak": 8
+  },
+  "note": "Extrapolation from three five-round trials, not a hard spending limit; upstream proxy retries and missing usage remain unknown"
+}

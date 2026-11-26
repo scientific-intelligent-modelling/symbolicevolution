@@ -32,6 +32,7 @@ FUNCTIONS = {
     "tanh", "pow2", "pow3",
 }
 FUNCTION_ALIASES = {
+    "Abs": "abs",
     "acos": "arccos",
     "asin": "arcsin",
     "atan": "arctan",

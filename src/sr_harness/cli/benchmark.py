@@ -403,10 +403,14 @@ def evaluate_problem(args, problem: Problem, sr_fn: Callable, exp_path: Path) ->
         "num_train": len(problem.train_samples),
         "num_test": len(problem.test_samples),
         "search_time": search_time,
+        "search_started_at": start_time,
+        "search_finished_at": start_time + search_time,
         "id_metrics": id_metrics,
         "ood_metrics": ood_metrics,
         "symbolic_acc": symbolic_acc['equivalent'],
         "symbolic_acc_detail": symbolic_acc['reason'],
+        "symbolic_acc_evidence": symbolic_acc,
+        "judge_token_usage": symbolic_acc.get("llm_usage", {}).get("token"),
     }
     if result.metadata:
         benchmark_result.update(result.metadata)
